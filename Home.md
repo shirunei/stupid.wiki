@@ -1,4 +1,4 @@
-Rewrite in progress of Memory.dll Primer - 
+Rewrite in progress of Memory.dll Primer - https://www.youtube.com/watch?v=OKJsbDDh5CE Video Tutorial
 
 First, open Visual Studio and create a new C# application (Win Forms, Console or WPF).
 
