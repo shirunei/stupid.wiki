@@ -13,8 +13,9 @@ Open the application's code view and add this to the very top of the code.
 Inside your namespace > class brackets add the following.
 
     public Mem MemLib = new Mem();
-
+*Legacy
 [Raise application privileges to administrative level.](https://github.com/erfg12/memory.dll/wiki/Administrative-Privileges)
+*
 
 Now open the process for read/write using the following code in whichever function you want. 
 
