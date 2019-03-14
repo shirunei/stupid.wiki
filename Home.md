@@ -18,6 +18,8 @@ Inside your namespace > class brackets add the following.
 *
 
 Now open the process for read/write using the following code in whichever function you want. 
+Click Projects _(top tab)_ > Manage NuGet Packages... > Browse _(top tab)_ > Search for memory.dll
+
 
 Use [Task Manager](https://www.digitalcitizen.life/sites/default/files/img/apps_64bit/32vs64bit2.png) > [Details](https://www.digitalcitizen.life/sites/default/files/img/apps_64bit/32vs64bit3.png) to find the specific GAME_NAME. Example: World of Warcraft is WoW.
 
